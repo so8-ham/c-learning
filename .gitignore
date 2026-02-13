@@ -1,0 +1,11 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+build/
+
+# IDE settings
+.vscode/
+
+# Other
+*.log
